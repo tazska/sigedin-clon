@@ -1,0 +1,112 @@
+:root {
+  --primary: #18668f;
+  --primary-600: #135074;
+  --primary-700: #0e3f5c;
+  --primary-100: #e6f1f7;
+  --primary-050: #f1f7fb;
+  --accent: #9a6400;
+
+  --bg: #f2f6fa;
+  --surface: #ffffff;
+  --surface-2: #f7fafc;
+  --text: #16262f;
+  --text-soft: #455761;
+  --muted: #5a6b76;
+  --border: #e0e8ef;
+  --border-strong: #cfdae3;
+  --shadow: 0 1px 2px rgba(16, 40, 55, 0.06), 0 8px 24px rgba(16, 40, 55, 0.06);
+  --shadow-sm: 0 1px 2px rgba(16, 40, 55, 0.08);
+  --focus: #2a8fc4;
+
+  --ok: #16703f;
+  --ok-bg: #e6f6ee;
+  --warn: #8a5605;
+  --warn-bg: #fdf3e0;
+  --danger: #c0392b;
+  --danger-bg: #fbeae8;
+  --info: #1f6f94;
+  --info-bg: #e6f1f7;
+
+  --radius: 14px;
+  --radius-sm: 9px;
+  --radius-md: 10px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+
+  --overlay: rgba(6, 20, 30, 0.55);
+  --brand-gradient: linear-gradient(130deg, var(--primary-700), var(--primary) 55%, #2a8fc4);
+  --shadow-primary: 0 4px 12px rgba(24, 102, 143, 0.22);
+
+  --sidebar-w: 288px;
+  --topbar-h: 66px;
+
+  --font: "Inter", "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 22px;
+  --sp-6: 30px;
+  --sp-7: 40px;
+
+  --s1: #155a7e;
+  --s2: #5c3bc0;
+  --s3: #8a5605;
+  --s4: #a52d54;
+  --s5: #16703f;
+  --s6: #1c5f8f;
+  --s7: #7333ad;
+  --s1-soft: #e2eff6;
+  --s2-soft: #eee9fb;
+  --s3-soft: #fbf0da;
+  --s4-soft: #fbe7ee;
+  --s5-soft: #e4f5ec;
+  --s6-soft: #e5f1fa;
+  --s7-soft: #f2e9fb;
+}
+
+[data-theme="dark"] {
+  --primary: #4aa3cc;
+  --primary-600: #3b8db5;
+  --primary-700: #63b4d8;
+  --primary-100: #17303f;
+  --primary-050: #132631;
+  --accent: #e6b24d;
+
+  --bg: #0c151d;
+  --surface: #142230;
+  --surface-2: #182838;
+  --text: #e8eef4;
+  --text-soft: #b7c5d0;
+  --muted: #90a2b0;
+  --border: #24384a;
+  --border-strong: #2f4759;
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 10px 30px rgba(0, 0, 0, 0.35);
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.45);
+  --focus: #6cb8dd;
+
+  --ok: #58c98d;
+  --ok-bg: #16342a;
+  --warn: #e6b24d;
+  --warn-bg: #33280f;
+  --danger: #f0776b;
+  --danger-bg: #371d1a;
+  --info: #6cb8dd;
+  --info-bg: #14303f;
+
+  --s1: #52a9d1;
+  --s2: #a991f0;
+  --s3: #e6b24d;
+  --s4: #ef8fb0;
+  --s5: #58c98d;
+  --s6: #6cb0e0;
+  --s7: #c39ae8;
+  --s1-soft: #16303f;
+  --s2-soft: #282141;
+  --s3-soft: #33280f;
+  --s4-soft: #351f29;
+  --s5-soft: #16342a;
+  --s6-soft: #14303f;
+  --s7-soft: #2b2038;
+}
